@@ -4,35 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "b5a60b01a151f229",
+        "id": "1eecb524996b9d3f",
         "type": "tabs",
         "children": [
           {
-            "id": "8a0a29e2e67c012a",
+            "id": "e67b2cef7ac8265b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "기획_결정사항.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "기획_결정사항"
-            }
-          },
-          {
-            "id": "f45aae0ad91e9e9c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "메트로베니아 구현 방안.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "메트로베니아 구현 방안"
+              "title": "새 탭"
             }
           }
         ]
@@ -202,8 +184,12 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "8a0a29e2e67c012a",
+  "active": "e67b2cef7ac8265b",
   "lastOpenFiles": [
+    "file:C:/Project/RatQuixote/AGENTS.md",
+    "기획_결정사항.md",
+    "메트로베니아 구현 방안.md",
+    "ALONE(가제) 컨셉 기획.md",
     "unity/Library/expandedItems",
     "unity/Temp/UnityTempFile-fc0b5a6775aa8a24397911a860e92f9c",
     "unity/Temp/UnityTempFile-0000cabf8b0bed04180cc4a1416407d6",
@@ -214,7 +200,6 @@
     "unity/Temp/Burst/burst-aotahiytu8b.vgw",
     "unity/Temp/Burst/burst-aot6814p92a.zuo",
     "unity/Temp/Burst/burst-aots5li2hkk.8md",
-    "unity/Temp/Burst/burst-aotumbog3n1.1lp",
     "unity/codex/results/09_shrine.md",
     "unity/codex/results/08_water_props.md",
     "unity/codex/results/07_ground_detail.md",
@@ -244,8 +229,6 @@
     "unity/codex/02_border.md",
     "unity/codex/01_gates.md",
     "unity/codex/00_common.md",
-    "기획서/art/prompts.md",
-    "메트로베니아 구현 방안.md",
-    "ALONE(가제) 컨셉 기획.md"
+    "기획서/art/prompts.md"
   ]
 }
